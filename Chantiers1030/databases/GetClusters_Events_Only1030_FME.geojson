@@ -6892,6 +6892,28 @@
 			"type" : "Feature",
 			"geometry" : {
 				"type" : "Point",
+				"coordinates" : [ 4.3621895427, 50.8582267082 ]
+			},
+			"properties" : {
+				"Chantier" : 40850,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 06:00:00",
+				"DateFin" : "07/05/2027 19:35:00",
+				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode, Schaerbeek",
+				"Statut" : "Enregistré",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants Brabant - Prairie",
+				"Description" : "",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
 				"coordinates" : [ 4.3680757981, 50.8547832482 ]
 			},
 			"properties" : {
@@ -6906,116 +6928,6 @@
 				"Zones de police" : "ZP POLBRUNO",
 				"Libelle" : "Fête des Commerçants Méridien Haecht",
 				"Description" : "",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3722358434, 50.8535496968 ]
-			},
-			"properties" : {
-				"Chantier" : 41724,
-				"SectorName" : "Dehors",
-				"DateDebut" : "04/11/2026 07:00:00",
-				"DateFin" : "06/11/2026 19:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode, Schaerbeek",
-				"Statut" : "Enregistré",
-				"Type" : "Autres événements communaux",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Elagage Communal",
-				"Description" : "",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3724763531, 50.856517258 ]
-			},
-			"properties" : {
-				"Chantier" : 41745,
-				"SectorName" : "Dehors",
-				"DateDebut" : "07/11/2026 07:00:00",
-				"DateFin" : "07/11/2026 19:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Autres événements communaux",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Elagage Communal",
-				"Description" : "Elagage communal",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3722236951, 50.8522262861 ]
-			},
-			"properties" : {
-				"Chantier" : 41765,
-				"SectorName" : "Dehors",
-				"DateDebut" : "04/11/2026 07:00:00",
-				"DateFin" : "06/11/2026 19:50:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Autres événements communaux",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Elagage Communal",
-				"Description" : "Elagage Communal",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.376064003, 50.85292044 ]
-			},
-			"properties" : {
-				"Chantier" : 41791,
-				"SectorName" : "Dehors",
-				"DateDebut" : "10/11/2026 07:00:00",
-				"DateFin" : "14/11/2026 19:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Autres événements communaux",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Elagage Communal",
-				"Description" : "Elagage",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3739041212, 50.8509331271 ]
-			},
-			"properties" : {
-				"Chantier" : 41811,
-				"SectorName" : "Dehors",
-				"DateDebut" : "10/11/2026 06:59:00",
-				"DateFin" : "14/11/2026 19:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Autres événements communaux",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Elagage Communal",
-				"Description" : "Elagage Communal",
 				"ObjType" : "E",
 				"SymbolInfo" : "event"
 			}
@@ -7236,6 +7148,28 @@
 				"Zones de police" : "ZP POLBRUNO",
 				"Libelle" : "Formation prévention incendie",
 				"Description" : "Formation prévention incendie",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3686339993, 50.8542218979 ]
+			},
+			"properties" : {
+				"Chantier" : 42355,
+				"SectorName" : "Dehors",
+				"DateDebut" : "04/05/2027 11:00:00",
+				"DateFin" : "04/05/2027 17:00:00",
+				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode",
+				"Statut" : "Enregistré",
+				"Type" : "Autres événements communaux",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Carnaval de Saint Josse",
+				"Description" : "Nouveau plan car B1-40735 défaillant",
 				"ObjType" : "E",
 				"SymbolInfo" : "event"
 			}
@@ -8633,50 +8567,6 @@
 				"coordinates" : [ 4.3618921297, 50.8566184807 ]
 			},
 			"properties" : {
-				"Chantier" : 42902,
-				"SectorName" : "Dehors",
-				"DateDebut" : "21/09/2024 06:00:00",
-				"DateFin" : "04/11/2026 16:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Marchés",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Marché hebdomadaire du Nord",
-				"Description" : "Marché hebdomadaire du Nord tous les samedis.\n",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3618921297, 50.8566184807 ]
-			},
-			"properties" : {
-				"Chantier" : 42903,
-				"SectorName" : "Dehors",
-				"DateDebut" : "28/09/2024 06:00:00",
-				"DateFin" : "11/11/2026 16:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Marchés",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Marché hebdomadaire du Nord",
-				"Description" : "Marché hebdomadaire du Nord tous les samedis.\n",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3618921297, 50.8566184807 ]
-			},
-			"properties" : {
 				"Chantier" : 42904,
 				"SectorName" : "Dehors",
 				"DateDebut" : "05/10/2024 06:00:00",
@@ -9026,6 +8916,138 @@
 			"type" : "Feature",
 			"geometry" : {
 				"type" : "Point",
+				"coordinates" : [ 4.36954937, 50.8540942754 ]
+			},
+			"properties" : {
+				"Chantier" : 43596,
+				"SectorName" : "Dehors",
+				"DateDebut" : "04/05/2027 06:00:00",
+				"DateFin" : "04/05/2027 22:00:00",
+				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode",
+				"Statut" : "Enregistré",
+				"Type" : "Fêtes, concerts, parades",
+				"Url" : "SJTN - Carnaval ",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "SJTN - Carnaval ",
+				"Description" : "SJTN - Carnaval ",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.368603668, 50.8544252959 ]
+			},
+			"properties" : {
+				"Chantier" : 43616,
+				"SectorName" : "Dehors",
+				"DateDebut" : "04/05/2027 06:00:00",
+				"DateFin" : "04/05/2027 22:00:00",
+				"Gestionnaire" : "Saint-Josse-ten-Noode",
+				"Statut" : "Validation Demandée",
+				"Type" : "Fêtes, concerts, parades",
+				"Url" : "SJTN - Carnaval ",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "SJTN - Carnaval ",
+				"Description" : "SJTN - Carnaval ",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3712658938, 50.8534934113 ]
+			},
+			"properties" : {
+				"Chantier" : 43636,
+				"SectorName" : "Dehors",
+				"DateDebut" : "04/05/2027 06:00:00",
+				"DateFin" : "04/05/2027 22:00:00",
+				"Gestionnaire" : "Administrateur Régional",
+				"Statut" : "Validation Demandée",
+				"Type" : "Fêtes, concerts, parades",
+				"Url" : "SJTN - Carnaval ",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "SJTN - Carnaval ",
+				"Description" : "SJTN - Carnaval ",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3683723136, 50.8552465061 ]
+			},
+			"properties" : {
+				"Chantier" : 43945,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode",
+				"Statut" : "Enregistré",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3681092898, 50.854725853 ]
+			},
+			"properties" : {
+				"Chantier" : 43965,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Saint-Josse-ten-Noode",
+				"Statut" : "Validation Demandée",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3684292, 50.8553591106 ]
+			},
+			"properties" : {
+				"Chantier" : 43985,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Administrateur Régional",
+				"Statut" : "Validation Demandée",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
 				"coordinates" : [ 4.3540349747, 50.8593053768 ]
 			},
 			"properties" : {
@@ -9084,6 +9106,50 @@
 				"Zones de police" : "ZP BRUXELLES CAPITALE IXELLES",
 				"Libelle" : "Glibert ZPZ POLBRU",
 				"Description" : "",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3685964401, 50.8544888631 ]
+			},
+			"properties" : {
+				"Chantier" : 44998,
+				"SectorName" : "Dehors",
+				"DateDebut" : "04/05/2027 06:00:00",
+				"DateFin" : "04/05/2027 22:00:00",
+				"Gestionnaire" : "Saint-Josse-ten-Noode",
+				"Statut" : "Validation Demandée",
+				"Type" : "Fêtes, concerts, parades",
+				"Url" : "SJTN - Carnaval ",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "SJTN - Carnaval ",
+				"Description" : "SJTN - Carnaval ",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3712658542, 50.8534934217 ]
+			},
+			"properties" : {
+				"Chantier" : 45018,
+				"SectorName" : "Dehors",
+				"DateDebut" : "04/05/2027 06:00:00",
+				"DateFin" : "04/05/2027 22:00:00",
+				"Gestionnaire" : "Administrateur Régional",
+				"Statut" : "Validation Demandée",
+				"Type" : "Fêtes, concerts, parades",
+				"Url" : "SJTN - Carnaval ",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "SJTN - Carnaval ",
+				"Description" : "SJTN - Carnaval ",
 				"ObjType" : "E",
 				"SymbolInfo" : "event"
 			}
@@ -11779,50 +11845,6 @@
 				"coordinates" : [ 4.3597986366, 50.8566150067 ]
 			},
 			"properties" : {
-				"Chantier" : 45391,
-				"SectorName" : "Dehors",
-				"DateDebut" : "08/11/2025 06:59:00",
-				"DateFin" : "08/11/2026 18:00:00",
-				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Marchés",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Marché du Nord",
-				"Description" : "",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3597986366, 50.8566150067 ]
-			},
-			"properties" : {
-				"Chantier" : 45392,
-				"SectorName" : "Dehors",
-				"DateDebut" : "15/11/2025 06:59:00",
-				"DateFin" : "15/11/2026 18:00:00",
-				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Marchés",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Marché du Nord",
-				"Description" : "",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3597986366, 50.8566150067 ]
-			},
-			"properties" : {
 				"Chantier" : 45393,
 				"SectorName" : "Dehors",
 				"DateDebut" : "22/11/2025 06:59:00",
@@ -12380,50 +12402,6 @@
 				"Gestionnaire" : "Administrateur Régional, Saint-Josse-ten-Noode",
 				"Statut" : "Enregistré",
 				"Type" : "Marchés",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Marché du Nord",
-				"Description" : "",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3616627467, 50.8586193548 ]
-			},
-			"properties" : {
-				"Chantier" : 45451,
-				"SectorName" : "Dehors",
-				"DateDebut" : "08/11/2025 07:00:00",
-				"DateFin" : "08/11/2026 18:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Convois Exceptionnels",
-				"Url" : "",
-				"Zones de police" : "ZP POLBRUNO",
-				"Libelle" : "Marché du Nord",
-				"Description" : "",
-				"ObjType" : "E",
-				"SymbolInfo" : "event"
-			}
-		},
-		{
-			"type" : "Feature",
-			"geometry" : {
-				"type" : "Point",
-				"coordinates" : [ 4.3616627467, 50.8586193548 ]
-			},
-			"properties" : {
-				"Chantier" : 45452,
-				"SectorName" : "Dehors",
-				"DateDebut" : "15/11/2025 07:00:00",
-				"DateFin" : "15/11/2026 18:00:00",
-				"Gestionnaire" : "Saint-Josse-ten-Noode",
-				"Statut" : "Enregistré",
-				"Type" : "Convois Exceptionnels",
 				"Url" : "",
 				"Zones de police" : "ZP POLBRUNO",
 				"Libelle" : "Marché du Nord",
@@ -13008,6 +12986,50 @@
 			"type" : "Feature",
 			"geometry" : {
 				"type" : "Point",
+				"coordinates" : [ 4.3681092898, 50.854725853 ]
+			},
+			"properties" : {
+				"Chantier" : 45530,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Saint-Josse-ten-Noode",
+				"Statut" : "Validation Demandée",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3684292, 50.8553591106 ]
+			},
+			"properties" : {
+				"Chantier" : 45550,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Administrateur Régional",
+				"Statut" : "Validation Demandée",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
 				"coordinates" : [ 4.3595861492, 50.858535603 ]
 			},
 			"properties" : {
@@ -13066,6 +13088,50 @@
 				"Zones de police" : "ZP BRUXELLES CAPITALE IXELLES, ZP POLBRUNO",
 				"Libelle" : "OI POLICE 120",
 				"Description" : "Evénement potentiel\nConnaissance de la survenue de l'événement à J-5",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3681093481, 50.854725882 ]
+			},
+			"properties" : {
+				"Chantier" : 46239,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Saint-Josse-ten-Noode",
+				"Statut" : "Validation Demandée",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
+				"ObjType" : "E",
+				"SymbolInfo" : "event"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 4.3684291942, 50.8553591178 ]
+			},
+			"properties" : {
+				"Chantier" : 46259,
+				"SectorName" : "Dehors",
+				"DateDebut" : "07/05/2027 09:00:00",
+				"DateFin" : "07/05/2027 19:00:00",
+				"Gestionnaire" : "Administrateur Régional",
+				"Statut" : "Validation Demandée",
+				"Type" : "Brocantes",
+				"Url" : "",
+				"Zones de police" : "ZP POLBRUNO",
+				"Libelle" : "Fête des Commerçants",
+				"Description" : "Fête des Commerçants",
 				"ObjType" : "E",
 				"SymbolInfo" : "event"
 			}
